@@ -3,10 +3,10 @@
     <div class="container">
       <div class="section-header">
         <div class="tag">Couverture</div>
-        <h2 class="section-title">Zones d'intervention en Belgique</h2>
+        <h2 class="section-title">Serrurier SOS Urgent — Zones d'intervention Bruxelles</h2>
         <p class="section-desc">
-          Serrurier d'urgence disponible dans toutes les communes de Bruxelles-Capitale
-          et ses environs — intervention rapide 24h/24 et 7j/7
+          Serrurier SOS rapide disponible 24h/24 dans toutes les communes de Bruxelles-Capitale
+          et ses environs. Urgence clés &amp; serrures — intervention rapide garantie.
         </p>
       </div>
 
@@ -32,19 +32,20 @@
       </div>
 
       <div class="seo-text">
-        <h3>Serrurier d'urgence Bruxelles — Disponible 24h/24 et 7j/7</h3>
+        <h3>Serrurier SOS Urgent Bruxelles — Clés Rapides 24h/24 et 7j/7</h3>
         <p>
-          Notre service de serrurerie couvre l'ensemble de la <strong>Région de Bruxelles-Capitale</strong>
-          et ses communes environnantes. Que vous soyez à <strong>Anderlecht</strong>,
-          <strong>Ixelles</strong>, <strong>Schaerbeek</strong>, <strong>Molenbeek</strong> ou dans
-          n'importe quelle autre commune bruxelloise, notre serrurier se déplace rapidement pour
-          résoudre votre problème.
+          Notre service de <strong>serrurerie SOS urgente</strong> couvre l'ensemble de la
+          <strong>Région de Bruxelles-Capitale</strong> et ses communes environnantes.
+          Que vous soyez à <strong>Anderlecht</strong>, <strong>Ixelles</strong>,
+          <strong>Schaerbeek</strong>, <strong>Molenbeek</strong> ou dans n'importe quelle
+          autre commune bruxelloise, notre serrurier SOS se déplace <strong>rapidement</strong>
+          pour résoudre votre urgence de serrurerie ou de clés.
         </p>
         <p>
-          Pour toute urgence serrurerie à Bruxelles — ouverture de porte, clé perdue, serrure bloquée
-          ou dépannage après effraction — contactez-nous au
-          <a href="tel:+32465352138"><strong>0465 35 21 38</strong></a> ou via WhatsApp.
-          Nous intervenons 24 heures sur 24, 7 jours sur 7, dimanches et jours fériés inclus.
+          Pour toute <strong>urgence serrurier rapide</strong> à Bruxelles — SOS ouverture de porte,
+          clé perdue urgente, serrure bloquée ou dépannage rapide après effraction — contactez-nous au
+          <a href="tel:+32465352138"><strong>0465 35 21 38</strong></a> ou via WhatsApp SOS.
+          Intervention rapide 24 heures sur 24, 7 jours sur 7, dimanches et jours fériés inclus.
         </p>
       </div>
     </div>

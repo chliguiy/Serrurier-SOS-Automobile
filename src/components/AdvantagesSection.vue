@@ -21,33 +21,33 @@
 const advantages = [
   {
     icon: '⚡',
-    title: 'Intervention rapide',
-    desc: 'Nous arrivons vite, peu importe l\'heure. Notre priorité est de vous dépanner le plus rapidement possible.',
+    title: 'Intervention SOS rapide',
+    desc: 'Délai moyen de 20 minutes. Notre serrurier SOS arrive vite, peu importe l\'heure — urgences prioritaires.',
   },
   {
     icon: '🕐',
-    title: 'Disponible 24h/24 7j/7',
-    desc: 'Urgence le dimanche ? La nuit ? Nous sommes disponibles à tout moment pour vous aider.',
+    title: 'Urgent 24h/24 · 7j/7',
+    desc: 'SOS serrurerie le dimanche ? La nuit ? Jours fériés ? Nous répondons à toutes les urgences, tout le temps.',
   },
   {
-    icon: '🔨',
-    title: 'Travail soigné',
-    desc: 'Ouverture sans casse garantie. Nous intervenons proprement, sans endommager vos portes ni vos véhicules.',
+    icon: '🔑',
+    title: 'Clés rapides — toutes marques',
+    desc: 'Clé perdue, cassée ou oubliée ? Fabrication et programmation rapide de clé sur place, sans attente.',
   },
   {
     icon: '🏠',
-    title: 'Auto & Maison',
-    desc: 'Un seul prestataire pour vos serrureries automobile et résidentielle. Service complet et polyvalent.',
+    title: 'SOS Auto & Maison',
+    desc: 'Un seul numéro SOS pour vos urgences serrurerie automobile et résidentielle. Disponible 24h/24.',
   },
   {
     icon: '🚗',
-    title: 'Service mobile',
-    desc: 'Nous venons directement à vous — domicile, lieu de travail ou près de votre véhicule, partout.',
+    title: 'Service mobile rapide',
+    desc: 'Votre serrurier SOS se déplace directement chez vous — domicile, parking ou bord de route.',
   },
   {
-    icon: '💎',
-    title: 'Service fiable',
-    desc: 'Sérieux, ponctuel et professionnel. Nous vous accompagnons du premier appel jusqu\'à la résolution.',
+    icon: '🛡️',
+    title: 'Ouverture sans casse garantie',
+    desc: 'Techniques d\'ouverture rapide non destructives. Votre porte et votre serrure restent intactes.',
   },
 ]
 </script>

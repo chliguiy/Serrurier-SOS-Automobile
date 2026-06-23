@@ -3,7 +3,7 @@
     <div class="container nav-inner">
       <div class="logo">
         <span class="logo-icon">🔑</span>
-        <span class="logo-text">Serrurier SOS</span>
+        <span class="logo-text">Serrurier SOS <span class="logo-urgent">Urgent</span></span>
       </div>
       <nav :class="['nav-links', { open: menuOpen }]">
         <a href="#accueil" @click="close">Accueil</a>
@@ -77,6 +77,19 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
 
 .logo-icon {
   font-size: 1.5rem;
+}
+
+.logo-urgent {
+  background: rgba(220, 38, 38, 0.2);
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  color: #f87171;
+  font-size: 0.65rem;
+  padding: 1px 6px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  vertical-align: middle;
+  margin-left: 2px;
 }
 
 .nav-links {

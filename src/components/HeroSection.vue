@@ -2,19 +2,24 @@
   <section id="accueil" class="hero">
     <div class="hero-bg"></div>
     <div class="container hero-content">
-      <div class="hero-badge">🚨 Service en ligne 24h/24 et 7j/7</div>
-      <h1>Serrurier SOS<br><span class="highlight">Automobile & Maison</span></h1>
+      <div class="hero-badges">
+        <span class="hero-badge red">🚨 URGENT SOS</span>
+        <span class="hero-badge gold">⚡ Intervention Rapide</span>
+        <span class="hero-badge">🕐 24h/24 · 7j/7</span>
+      </div>
+      <h1>Serrurier <span class="highlight">SOS Urgent</span><br>Bruxelles — Clés Rapides</h1>
       <p class="hero-subtitle">
-        Besoin d'un serrurier en urgence ? Nous intervenons rapidement pour tous vos dépannages
-        de serrurerie automobile et maison, de jour comme de nuit.
+        Besoin d'un serrurier SOS en urgence à Bruxelles ? Intervention <strong>rapide garantie</strong>
+        pour toutes vos urgences serrurerie automobile et maison — clés perdues, ouverture de porte,
+        serrure bloquée. De jour comme de nuit.
       </p>
 
       <div class="hero-btns">
-        <a href="tel:+32465352138" class="btn btn-primary">
-          📞 0465 35 21 38
+        <a href="tel:+32465352138" class="btn btn-primary btn-pulse">
+          📞 Urgence — 0465 35 21 38
         </a>
         <a href="https://wa.me/32465352138" target="_blank" class="btn btn-whatsapp">
-          💬 WhatsApp
+          💬 SOS WhatsApp
         </a>
       </div>
 
@@ -39,19 +44,19 @@
 
 <script setup>
 const services = [
-  'Ouverture de portes',
-  'Clés perdues ou cassées',
-  'Serrure bloquée',
-  'Remplacement de serrure',
-  'Dépannage après effraction',
-  'Ouverture de véhicules toutes marques',
+  'SOS clés perdues — urgent',
+  'Ouverture porte rapide sans casse',
+  'Serrure bloquée — dépannage SOS',
+  'Remplacement serrure urgent',
+  'Dépannage rapide après effraction',
+  'Ouverture voiture toutes marques',
 ]
 
 const stats = [
   { number: '24h/24', label: 'Disponible' },
   { number: '7j/7', label: 'Toute la semaine' },
-  { number: 'Rapide', label: 'Intervention' },
-  { number: '100%', label: 'Mobile' },
+  { number: '20min', label: 'Délai rapide' },
+  { number: 'SOS', label: 'Urgence' },
 ]
 </script>
 
@@ -89,17 +94,50 @@ const stats = [
   z-index: 1;
 }
 
+.hero-badges {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
 .hero-badge {
   display: inline-block;
   background: rgba(212,160,23,0.15);
   border: 1px solid rgba(212,160,23,0.4);
   color: var(--primary);
-  padding: 6px 16px;
+  padding: 5px 14px;
   border-radius: 20px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 1px;
-  margin-bottom: 1.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.hero-badge.red {
+  background: rgba(220, 38, 38, 0.15);
+  border-color: rgba(220, 38, 38, 0.5);
+  color: #f87171;
+  animation: blink 2s infinite;
+}
+
+.hero-badge.gold {
+  background: rgba(212,160,23,0.2);
+  border-color: rgba(212,160,23,0.6);
+  color: var(--primary);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.btn-pulse {
+  animation: btnPulse 2.5s infinite;
+}
+
+@keyframes btnPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212,160,23,0.4); }
+  50% { box-shadow: 0 0 0 12px rgba(212,160,23,0); }
 }
 
 h1 {
