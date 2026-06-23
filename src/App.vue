@@ -7,6 +7,8 @@
       <ServicesSection />
       <MaisonSection />
       <AdvantagesSection />
+      <ZonesSection />
+      <FaqSection />
       <ContactSection />
     </main>
     <FooterSection />
@@ -20,6 +22,8 @@ import AboutSection from './components/AboutSection.vue'
 import ServicesSection from './components/ServicesSection.vue'
 import MaisonSection from './components/MaisonSection.vue'
 import AdvantagesSection from './components/AdvantagesSection.vue'
+import ZonesSection from './components/ZonesSection.vue'
+import FaqSection from './components/FaqSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import FooterSection from './components/FooterSection.vue'
 </script>
